@@ -2,6 +2,13 @@
 
 # Mat-O-Wahl - Ein einfach zu bedienender, freier Wahl-O-Mat Klon für jedermann
 
+## NEU-ENTWICKLUNG / UPGRADE
+
+Seit Herbst / Winter 2026 gibt es eine Beta-Version 0.7.x
+Diese bietet mehr Funktionen und läuft bereits stabil.
+Bitte ziehen Sie stattdessen die neue Version in Betracht. :) 
+https://github.com/msteudtn/Mat-O-Wahl/tree/v0.7.0
+
 ## LIVE-DEMO
 
 https://www.mat-o-wahl.de/ -> Ausprobieren (DE) :beer:
@@ -82,6 +89,13 @@ mathias . steudtner (a) mailbox . org
 ---
 
 # Mat-O-Wahl (*) - A simple to handle, free "Voting Advice Application" / "Electoral Compass" for everybody 
+
+## DEVELOPMENT / UPGRADE
+
+There's a new beta-version 0.7.x available since Autumn / Winter 2026.
+It has more features and is running stable. 
+Please consider using the new version. :) 
+https://github.com/msteudtn/Mat-O-Wahl/tree/v0.7.0
 
 ## LIVE-DEMO
 
