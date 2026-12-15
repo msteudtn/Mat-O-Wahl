@@ -9,7 +9,7 @@ License: GPL 3+
 
 // GLOBAL VARIABLES
 
-const version = "0.7.00.2026mmdd"
+const version = "0.7.00.20261215-beta"
 
 
 /* JSON-data of questions from GENERAL.JS / fnQuestionsArrayToJSON()
