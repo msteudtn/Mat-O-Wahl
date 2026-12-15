@@ -19,7 +19,7 @@
 
 ## Versions:
 
-### 0.7.00.2026mmdd
+### 0.7.00.20261215-beta
 
 - Complete rewrite / **breaking changes** !!!
 
